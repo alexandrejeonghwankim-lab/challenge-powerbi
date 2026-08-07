@@ -1,0 +1,33 @@
+{
+  "name": "RailPulse NMBS Inspired",
+  "dataColors": [
+    "#0070BA",
+    "#004A7C",
+    "#4D9BD0",
+    "#B3D8EC",
+    "#6AAED6",
+    "#86BDD9",
+    "#5F6B76"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#0070BA",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#004A7C"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#004A7C"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0070BA"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#1F2937"
+    }
+  }
+}
