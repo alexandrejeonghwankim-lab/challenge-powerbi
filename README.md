@@ -498,7 +498,7 @@ Duplicating a report page preserved hidden slicers and their interactions. Rebui
 
 1. Install Power BI Desktop on Windows.
 2. Download or clone this repository.
-3. Open `RailPulse_Sprint3_Full_Import_worked.pbix`.
+3. Open `RailPulse_Sprint3_PowerBI.pbix`.
 4. Use the Page Navigator to switch between report pages.
 5. In Power BI Desktop edit mode, use `Ctrl + click` on navigation buttons.
 6. Use the station, date and origin-hub slicers to explore the report.
@@ -510,7 +510,7 @@ The report uses imported data. A database refresh is not required to review the 
 ```text
 challenge-powerbi/
 ├── README.md
-├── RailPulse_Sprint3_Full_Import_worked.pbix
+├── RailPulse_Sprint3_PowerBI.pbix
 ├── nmbs-inspired-theme.json
 └── Screenshot/
     ├── 01_executive_dashboard_overall.png
