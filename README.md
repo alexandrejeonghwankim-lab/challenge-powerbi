@@ -493,6 +493,7 @@ Duplicating a report page preserved hidden slicers and their interactions. Rebui
 - Train classes outside IC, S and P are grouped as `Other`.
 - Platform results should be interpreted within the currently selected station.
 - Azure Maps ranking can include tied stations at the threshold.
+- **Inconsistent station-name languages:** The executive dashboard displays station names in English, while the scheduled network analysis and map use French station names from the static SNCB GTFS dataset. This difference comes from the source datasets and does not represent different stations. A future improvement would add a standardized station-name dimension or translation mapping so that all report pages use one consistent language.
 
 ## Running the report
 
